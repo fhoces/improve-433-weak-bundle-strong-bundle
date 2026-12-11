@@ -1,0 +1,9 @@
+choice	options	chosen	why	paper line
+Figure 4 parameters	caption (eta 0.85, muH 1+0.2m, muA 1.5+2m, epsilon 0.85, U-bar 0.40); footnote 3 (only eta and muH changed from Figures 1 to 3)	caption; footnote reading run as a diagnostic	the caption lists every value; the footnote names two changes only; fixed in the plan before any run	PAPER lines 1056 to 1057 and 1147 to 1148
+grid of m	any	80 equally spaced points from 0 to 3	the drawing of Figure 4 has 80 points per curve from 0 to 3 (read from the PDF vector drawing)	PDF page 22
+main output	Figure 4 employment, labour income, output, kink; a proposition	weak-bundle employment decline at m = 3 (to confirm by the project lead)	the only effect the paper puts a number on in words twice; Proposition 5 is "the clearest statement of the mechanism"	PAPER lines 845, 1054, 1142 to 1143
+match rule	rounds to the printed 7; within 4 percent of the index 93	either, both reported (to confirm)	PLAN-BRIEF rule for a number printed rounded in the text	PAPER line 1054
+Panel C earnings when a fixed type would leave	welfare V with the outside option, (20); best inside earnings only	V of (20), the outside option included	the paper says "chosen earnings"; the type s = (0.8, 0.8) never leaves on the grid, so both give the same curve	PAPER lines 1139, equation (20)
+knife-edge types	bundled or unbundled	bundled	the paper's convention	PAPER lines 527 to 529
+numerical method	grid in two dimensions; closed form in s2 with quadrature in s1; fixed-point iteration or root search	closed form in s2, adaptive quadrature in s1 with the kinks as break points, bracketed root search on tau	not stated in the paper; uniqueness of tau by Proposition 4 makes a bracketed root search safe	PAPER lines 664 to 670
+measure of the population	unit mass; any	unit mass (uniform density on [0.2, 1] squared)	the paper says the worker population has unit mass	PAPER line 908

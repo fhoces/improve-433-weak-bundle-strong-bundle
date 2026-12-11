@@ -1,0 +1,10 @@
+fig4 panel A weak: 80 points, 7 x ticks, 4 y ticks, calibration residual 1.54e-07
+fig4 panel B weak: 80 points, 7 x ticks, 4 y ticks, calibration residual 6.75e-07
+fig4 panel C weak: 80 points, 4 x ticks, 5 y ticks, calibration residual 5.82e-07
+fig4 panel D weak: 80 points, 4 x ticks, 3 y ticks, calibration residual 3.01e-06
+fig4 panel A strong: 80 points, 7 x ticks, 4 y ticks, calibration residual 1.54e-07
+fig4 panel B strong: 80 points, 7 x ticks, 4 y ticks, calibration residual 6.75e-07
+fig4 panel C strong: 80 points, 4 x ticks, 5 y ticks, calibration residual 5.82e-07
+fig4 panel D strong: 80 points, 4 x ticks, 3 y ticks, calibration residual 3.01e-06
+fig1 c_lower: 30 points, colour (0.06666667014360428, 0.0941176488995552, 0.15294118225574493), 4 x ticks, 7 y ticks, calibration residual 1.10e-07
+fig1 c_upper: 23 points, colour (0.06666667014360428, 0.0941176488995552, 0.15294118225574493), 4 x ticks, 7 y ticks, calibration residual 1.10e-07

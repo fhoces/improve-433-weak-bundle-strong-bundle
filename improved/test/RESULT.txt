@@ -1,0 +1,23 @@
+passed  T1 kappa equals 0.875 at Figure 1 values
+passed  T2 Omega_H rounds to 0.55 at Figure 1 values
+passed  T3 Lemma 1 time split is the maximum (Fig1)
+passed  T3 Lemma 1 time split is the maximum (Fig4)
+passed  T4 Lemma 2 kappa > 1 - alpha
+passed  T4b Lemma 2 earnings identities
+passed  T5 Proposition 1 sorting cutoff (grid of types)
+passed  T6 s1* increasing in m
+passed  T6b s1* decreasing in c
+passed  T7 Corollary 1 ordering of the cutoffs
+passed  T7b both cutoffs rise with m
+passed  T7c s1* at the cutoffs equals the support bounds
+passed  T8 Proposition 2 accessibility of the unbundled role
+passed  T9 interior point for Proposition 3
+passed  T9b Proposition 3 fixed-price expansion
+passed  T9c equation (28)
+passed  T10 Proposition 4 fixed-point map is increasing
+passed  T10b equilibrium solves (31) and the demand curve (29)
+passed  T11 quadrature agrees with an independent midpoint rule
+passed  T12 weak bundle of Figure 4 is pure unbundling at m = 0
+passed  T12b labour income at most revenue, employment at most one
+passed  T13 Proposition 5 condition (36) matches the employment change
+22 of 22 passed

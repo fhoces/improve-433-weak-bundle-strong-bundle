@@ -1,0 +1,42 @@
+Checks of row 433 (Garicano, Li and Wu, Weak Bundle, Strong Bundle), our code against the paper
+Thresholds fixed before the first comparison run (see code/compare.py header).
+
+=== Figure 4, caption reading (PRIMARY, decides the level)
+MAIN OUTPUT weak-bundle employment, m = 0 to 3: paper "by 7%" (index 93); ours index 92.797, decline 7.203 percent; rounds to 7: yes; within 4 percent of 93: yes; verdict MATCH
+weak-bundle population labour income: paper "by 12%" (index 88); ours 87.570, decline 12.430 percent; rounds to 12: yes; within 4 percent of 88: yes
+weak-bundle output: paper "up by over 100%"; ours index 212.155 (+112.2 percent): agrees
+strong-bundle employment: paper "essentially unchanged"; ours range 100.0000 to 100.0000
+strong-bundle kink: paper text "m = 2.68"; ours (c upper(m) = 0.80) m = 2.4792
+strong-bundle labour income before the kink: paper "declines by less than 4%"; ours lowest 99.470 (decline 0.530 percent)
+strong-bundle kink in the drawing (largest change of slope, panel B): between m = 2.4304 and 2.5063, at point 2.4684
+Drawn curves (80 points each, PDF vector drawing), largest gap in index points:
+  panel A weak  : end point drawn 92.797 ours 92.797; largest gap 0.0000 at m = 0.038 (drawn 99.783, ours 99.783): agree
+  panel A strong: end point drawn 100.000 ours 100.000; largest gap 0.0000 at m = 0.000 (drawn 100.000, ours 100.000): agree
+  panel B weak  : end point drawn 87.570 ours 87.570; largest gap 0.0000 at m = 0.266 (drawn 97.518, ours 97.518): agree
+  panel B strong: end point drawn 96.411 ours 96.411; largest gap 0.0000 at m = 0.684 (drawn 99.831, ours 99.831): agree
+  panel C weak  : end point drawn 92.297 ours 92.297; largest gap 0.0000 at m = 0.076 (drawn 99.492, ours 99.492): agree
+  panel C strong: end point drawn 96.314 ours 96.314; largest gap 0.0000 at m = 0.608 (drawn 99.848, ours 99.848): agree
+  panel D weak  : end point drawn 212.155 ours 212.155; largest gap 0.0000 at m = 2.962 (drawn 211.154, ours 211.154): agree
+  panel D strong: end point drawn 106.384 ours 106.384; largest gap 0.0000 at m = 2.772 (drawn 104.862, ours 104.862): agree
+
+=== Figure 4, footnote reading (diagnostic only)
+MAIN OUTPUT weak-bundle employment, m = 0 to 3: paper "by 7%" (index 93); ours index 89.651, decline 10.349 percent; rounds to 7: no; within 4 percent of 93: yes; verdict MATCH
+weak-bundle population labour income: paper "by 12%" (index 88); ours 85.943, decline 14.057 percent; rounds to 12: no; within 4 percent of 88: yes
+weak-bundle output: paper "up by over 100%"; ours index 183.295 (+83.3 percent): disagrees
+strong-bundle employment: paper "essentially unchanged"; ours range 99.8941 to 100.0000
+strong-bundle kink: paper text "m = 2.68"; ours (c upper(m) = 0.80) m = nan
+strong-bundle labour income before the kink: paper "declines by less than 4%"; ours lowest 99.135 (decline 0.865 percent)
+Drawn curves (80 points each, PDF vector drawing), largest gap in index points:
+  panel A weak  : end point drawn 92.797 ours 89.651; largest gap 3.1463 at m = 3.000 (drawn 92.797, ours 89.651): DIFFER
+  panel A strong: end point drawn 100.000 ours 99.894; largest gap 0.1059 at m = 3.000 (drawn 100.000, ours 99.894): DIFFER
+  panel B weak  : end point drawn 87.570 ours 85.943; largest gap 1.6266 at m = 3.000 (drawn 87.570, ours 85.943): DIFFER
+  panel B strong: end point drawn 96.411 ours 99.135; largest gap 2.7238 at m = 3.000 (drawn 96.411, ours 99.135): DIFFER
+  panel C weak  : end point drawn 92.297 ours 93.776; largest gap 1.4792 at m = 3.000 (drawn 92.297, ours 93.776): DIFFER
+  panel C strong: end point drawn 96.314 ours 99.186; largest gap 2.8719 at m = 3.000 (drawn 96.314, ours 99.186): DIFFER
+  panel D weak  : end point drawn 212.155 ours 183.295; largest gap 28.8602 at m = 3.000 (drawn 212.155, ours 183.295): DIFFER
+  panel D strong: end point drawn 106.384 ours 103.535; largest gap 2.8490 at m = 3.000 (drawn 106.384, ours 103.535): DIFFER
+
+=== Figure 1 cutoffs (Figure 1 values; demand plays no part), drawn against ours
+  c_lower: 30 drawn points, m from 0.000 to 2.500; largest gap 0.00000 in c: agree
+  c_upper: 23 drawn points, m from 0.000 to 2.500; largest gap 0.00000 in c: agree
+  kappa: paper 0.875, ours 0.875000; Omega_H: paper "about 0.55", ours 0.550161
